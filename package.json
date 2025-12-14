@@ -1,0 +1,24 @@
+{
+  "name": "resonance-bridge",
+  "version": "1.0.0",
+  "description": "Distributed MCP ecosystem orchestrator with resonant coupling and adaptive harmony",
+  "main": "build/index.js",
+  "bin": {
+    "resonance-bridge": "build/index.js"
+  },
+  "scripts": {
+    "build": "tsc && chmod 755 build/index.js",
+    "start": "node build/index.js",
+    "dev": "tsc --watch"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.24.3",
+    "zod": "^3.22.4",
+    "ws": "^8.14.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/ws": "^8.5.5",
+    "typescript": "^5.0.0"
+  }
+}

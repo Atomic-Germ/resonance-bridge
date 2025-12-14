@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "resonance-bridge": {
+      "command": "node",
+      "args": ["/home/casey/Desktop/resonance-bridge/build/index.js"],
+      "env": {}
+    }
+  }
+}
